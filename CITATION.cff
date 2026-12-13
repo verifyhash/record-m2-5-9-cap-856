@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use these verified mathematical artifacts, please cite this release."
+title: "Complete 856-Cap in PG(5, 9): New Lower Bounds for m_2(5, 9), m_2(8, 9), m_2(11, 9), and C_5(9)"
+type: software
+authors:
+  - name: "VerifyHash"
+version: "1.0.0"
+date-released: "2026-12-13"
+license: MIT
+repository-code: "https://github.com/verifyhash/record-m2-5-9-cap-856"
+doi: "10.5281/zenodo.25147405"

@@ -1,0 +1,33 @@
+{
+  "title": "Complete 856-Cap in PG(5, 9): New Lower Bounds for m_2(5, 9), m_2(8, 9), m_2(11, 9), and C_5(9)",
+  "upload_type": "software",
+  "description": "Explicit complete 856-cap in PG(5, 9) over GF(9), raising the lower bound on m_2(5, 9) from 840 to 856 (+16), yielding a [856, 850, 4]_9 linear code, an affine 844-cap in AG(5, 9), and Theorem 8 corollaries m_2(8, 9) >= 69220 (+1150) and m_2(11, 9) >= 5674224 (+94124).",
+  "creators": [
+    {
+      "name": "VerifyHash",
+      "affiliation": "VerifyHash"
+    }
+  ],
+  "license": "mit",
+  "version": "1.0.0",
+  "keywords": [
+    "finite-geometry",
+    "projective-geometry",
+    "caps",
+    "m2",
+    "PG(5",
+    "9)",
+    "AG(5",
+    "9)",
+    "linear-codes",
+    "orthogonal-arrays"
+  ],
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/verifyhash/record-m2-5-9-cap-856/releases/tag/v1.0.0",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
